@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>🪙 IdleMMO Trade Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<div class="card">
+<h1>🪙 IdleMMO Trade Calculator</h1>
+<div class="sub">Spend or receive gold with automatic fee calculations.</div>
+
+<div class="grid">
+<div id="mSpend" class="mode active">Spend Gold</div>
+<div id="mReceive" class="mode">Receive Gold</div>
+</div>
+
+<label id="inputLabel">Total Gold You Want To Spend</label>
+<input id="amount" type="number" min="11" placeholder="150000">
+
+<label class="opt"><input id="member" type="checkbox"> Membership (10% fee)</label>
+
+<div class="result">
+<div class="big" id="headline">-</div>
+<div class="row"><span>Gold in Trade</span><span id="trade">-</span></div>
+<div class="row"><span>Trade Fee</span><span id="fee">-</span></div>
+<div class="row"><span>Base Fee</span><span>10</span></div>
+<div class="row"><span>Total Spent</span><span id="spent">-</span></div>
+<div class="note" id="note">Enter a value.</div>
+<button id="copy">Copy Result</button>
+</div>
+
+<div class="footer">Settings are saved automatically using LocalStorage.</div>
+</div>
+</div>
+<script src="main.js"></script>
+</body>
+</html>
